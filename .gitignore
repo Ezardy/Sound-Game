@@ -78,3 +78,6 @@ Packages/
 NuGet/
 Plugins/
 SceneDependencyCache/
+*__pycache__*
+/Assets/StreamingAssets/voogle/generated
+/Assets/StreamingAssets/voogle/generated.meta

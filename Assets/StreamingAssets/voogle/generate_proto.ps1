@@ -1,0 +1,1 @@
+protoc-3.19.6 --proto_path=../../Messages/proto --python_out=generated Client.proto RequestTypeEnum.proto ResponseTypeEnum.proto Server.proto VoogleGroupEnum.proto
