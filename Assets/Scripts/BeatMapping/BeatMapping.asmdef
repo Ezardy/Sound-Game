@@ -1,0 +1,16 @@
+{
+    "name": "BeatMapping",
+    "rootNamespace": "",
+    "references": [
+        "GUID:583aa776b7f22404c8b896d0bf5bc948"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

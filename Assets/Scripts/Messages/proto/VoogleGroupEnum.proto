@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option csharp_namespace = "Voogle.proto";
+
+enum VoogleGroup {
+	VOOGLE_GROUP_UNSPECIFIED = 0;
+	STANDARD = 1;
+	CHARACTER = 2;
+}

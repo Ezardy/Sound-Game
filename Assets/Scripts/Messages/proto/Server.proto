@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option csharp_namespace = "Voogle.proto";
+
+import "ResponseTypeEnum.proto";
+import "VoogleGroupEnum.proto";
+
+message ResponseHeader {
+	ResponseType response = 1;
+}
+
+message GroupMatches {
+	VoogleGroup group = 1;
+	repeated string names = 2;
+	repeated float scores = 3;
+}
+
+message Matches {
+	repeated GroupMatches matches = 1;
+}

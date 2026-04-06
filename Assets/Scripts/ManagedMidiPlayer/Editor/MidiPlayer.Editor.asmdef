@@ -1,0 +1,18 @@
+{
+    "name": "MidiPlayer.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:4433e1051304ac7469bac65a34908621"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

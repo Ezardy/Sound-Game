@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option csharp_namespace = "Voogle.proto";
+
+enum ResponseType {
+	SERVER_UNSPECIFIED = 0;
+	UPDATED = 1;
+	MATCHES = 2;
+	PONG = 3;
+}

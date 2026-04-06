@@ -73,4 +73,8 @@ crashlytics-build.properties
 
 .plastic/
 .vsconfig
-ignore.conf
+.vscode/
+Packages/
+NuGet/
+Plugins/
+SceneDependencyCache/

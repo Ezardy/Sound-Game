@@ -1,0 +1,1 @@
+protoc-3.19.6.exe --proto_path=proto --csharp_out=generated --csharp_opt=serializable  Server.proto Client.proto RequestTypeEnum.proto ResponseTypeEnum.proto VoogleGroupEnum.proto

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option csharp_namespace = "Voogle.proto";
+
+enum RequestType {
+	REQUEST_UNSPECIFIED = 0;
+	DISCONNECT = 1;
+	UPDATE_VOOGLE = 2;
+	VOICE_QUERY = 3;
+	PING = 4;
+}

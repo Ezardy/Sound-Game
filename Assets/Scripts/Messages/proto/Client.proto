@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+option csharp_namespace = "Voogle.proto";
+
+import "RequestTypeEnum.proto";
+import "VoogleGroupEnum.proto";
+
+message RequestHeader {
+	RequestType type = 1;
+}
+
+message GroupSpecification {
+	VoogleGroup group = 1;
+	string description = 2;
+}
+
+message UpdateRequest {
+	VoogleGroup group = 1;
+}
+
+message VoiceQuery {
+	uint32 count = 1;
+	repeated float data = 2;
+	int32 freq = 3;
+	repeated GroupSpecification specifications = 4;
+}

@@ -1,0 +1,1194 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67edeb0fc0c6e8346a817ca7d4166ffd, type: 3}
+  m_Name: PlayerRotation
+  m_EditorClassIdentifier: 
+  nodes:
+  - rid: 7527129430544089431
+  - rid: 7527129452888719701
+  - rid: 7527129452888719702
+  - rid: 7527129452888719703
+  - rid: 7527129452888719704
+  - rid: 7527129452888719705
+  - rid: 7527129452888719706
+  - rid: 7527129452888719707
+  - rid: 7527129452888719712
+  - rid: 7527129452888719714
+  - rid: 7527129452888719715
+  - rid: 7527129476110221390
+  - rid: 7527129476110221392
+  - rid: 7527129476110221393
+  - rid: 7527129501058990427
+  - rid: 7527129501058990428
+  - rid: 7527129501058990429
+  - rid: 7527129564507013128
+  - rid: 7527129564507013131
+  - rid: 7527129564507013135
+  - rid: 7527129564507013138
+  - rid: 7527129564507013218
+  - rid: 7527129564507013219
+  - rid: 7527129564507013223
+  - rid: 7527129564507013224
+  - rid: 7527129564507013225
+  - rid: 7527129564507013227
+  - rid: 7527129564507013228
+  - rid: 7527129564507013229
+  - rid: 7527129575414824960
+  - rid: 7527129575414824961
+  - rid: 7527129575414825039
+  - rid: 7527129747899285592
+  - rid: 7527129747899285593
+  - rid: 7527129747899285594
+  - rid: 7527129747899285596
+  - rid: 7527129752716705868
+  - rid: 8271589722675740746
+  - rid: 8271589722675740749
+  - rid: 8271589722675740752
+  edges:
+  - FileId: 653e37b4-7074-4d47-b817-b91908d3c262
+    owner: {fileID: 11400000}
+    toNodeFileId: 9bfe5875-ae69-4897-ba98-cc4bc64252da
+    fromNodeFileId: 58f8f319-d910-446b-96e9-5c8085109569
+    toPortIdentifier: entity
+    fromPortIdentifier: PrefabEntity
+    IsHidden: 0
+  - FileId: 45a2ed06-7035-49f5-a431-5b302618d02c
+    owner: {fileID: 11400000}
+    toNodeFileId: deac340b-9b31-446b-b8eb-54be5c14f791
+    fromNodeFileId: 61cd2655-669c-4291-b956-46622dfe8569
+    toPortIdentifier: entity
+    fromPortIdentifier: PrefabEntity
+    IsHidden: 0
+  - FileId: a33db7ca-c923-4ded-9416-c9fe3ab42b5f
+    owner: {fileID: 11400000}
+    toNodeFileId: d1652c5b-795a-42af-aac0-91b19ab4b7ba
+    fromNodeFileId: 58f8f319-d910-446b-96e9-5c8085109569
+    toPortIdentifier: entity
+    fromPortIdentifier: PrefabEntity
+    IsHidden: 0
+  - FileId: e2c25e23-5a6f-461d-aa5a-fedb2dbeb9cc
+    owner: {fileID: 11400000}
+    toNodeFileId: e4abcf9a-3479-4e6c-a46e-28e26ede2866
+    fromNodeFileId: 61cd2655-669c-4291-b956-46622dfe8569
+    toPortIdentifier: entity
+    fromPortIdentifier: PrefabEntity
+    IsHidden: 0
+  - FileId: ca1dd3a2-3185-4c82-bd46-a90c61c15a19
+    owner: {fileID: 11400000}
+    toNodeFileId: cd347f91-50b1-464f-ba95-9e618f0a37f0
+    fromNodeFileId: f17d63a8-8d31-4206-aa3c-0e5a3611785d
+    toPortIdentifier: transform
+    fromPortIdentifier: worldTransform_out
+    IsHidden: 0
+  - FileId: eede9a83-4324-4c89-9a54-259d9e6a6346
+    owner: {fileID: 11400000}
+    toNodeFileId: b2f84aa5-2c7d-4965-9299-8c4d628ba860
+    fromNodeFileId: d1652c5b-795a-42af-aac0-91b19ab4b7ba
+    toPortIdentifier: transform
+    fromPortIdentifier: worldTransform_out
+    IsHidden: 0
+  - FileId: 7a3395c5-2b4c-4fb3-963c-6d4908aaf574
+    owner: {fileID: 11400000}
+    toNodeFileId: d0fe50b6-65de-41ce-9bfe-b5820e314369
+    fromNodeFileId: e4abcf9a-3479-4e6c-a46e-28e26ede2866
+    toPortIdentifier: transform
+    fromPortIdentifier: worldTransform_out
+    IsHidden: 0
+  - FileId: c86f3645-7537-485d-9fd5-3aa9e36031c4
+    owner: {fileID: 11400000}
+    toNodeFileId: 45d599bc-96e3-424d-936f-99e42eb7d0e0
+    fromNodeFileId: 9bfe5875-ae69-4897-ba98-cc4bc64252da
+    toPortIdentifier: note
+    fromPortIdentifier: note_out
+    IsHidden: 0
+  - FileId: b16aa969-a781-413c-8d65-68d5ed4312a5
+    owner: {fileID: 11400000}
+    toNodeFileId: e02023d1-8098-472b-b758-648e4ff76d44
+    fromNodeFileId: deac340b-9b31-446b-b8eb-54be5c14f791
+    toPortIdentifier: note
+    fromPortIdentifier: note_out
+    IsHidden: 0
+  - FileId: e23d12ea-e5bf-4f4a-b16e-37e1d1d90429
+    owner: {fileID: 11400000}
+    toNodeFileId: eca875fe-ae40-4c61-a6b1-e12270b9fa5c
+    fromNodeFileId: cd347f91-50b1-464f-ba95-9e618f0a37f0
+    toPortIdentifier: b
+    fromPortIdentifier: forwardDirection
+    IsHidden: 0
+  - FileId: 4dcf109e-36b9-433c-a7ae-64e017b7da88
+    owner: {fileID: 11400000}
+    toNodeFileId: 3ffb343b-d114-479b-89d0-d34f456109b0
+    fromNodeFileId: cd347f91-50b1-464f-ba95-9e618f0a37f0
+    toPortIdentifier: b
+    fromPortIdentifier: forwardDirection
+    IsHidden: 0
+  - FileId: 4f22a6e8-2581-4d84-92b9-a741f043fca7
+    owner: {fileID: 11400000}
+    toNodeFileId: 36d22c6b-36af-44aa-913a-e11a04b4af0f
+    fromNodeFileId: 4518ec89-e112-41da-8f23-d99f54fbf0e9
+    toPortIdentifier: entity
+    fromPortIdentifier: Output
+    IsHidden: 0
+  - FileId: 5c199b55-50f2-4908-be38-10c965858383
+    owner: {fileID: 11400000}
+    toNodeFileId: eb305209-f90b-4dd5-bcdc-23955f2d1b16
+    fromNodeFileId: 70475f31-e62e-4050-93e5-346ef91cebb3
+    toPortIdentifier: x
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 11ca031b-5413-4543-889f-0ff269781962
+    owner: {fileID: 11400000}
+    toNodeFileId: d79435e0-00f1-4ab4-a847-0c27ca8cd916
+    fromNodeFileId: cfd72729-7a4c-4c8b-85f1-23bac264757f
+    toPortIdentifier: entity
+    fromPortIdentifier: Output
+    IsHidden: 0
+  - FileId: bdf57aa7-2332-4d4e-bd27-9444653dd501
+    owner: {fileID: 11400000}
+    toNodeFileId: eb305209-f90b-4dd5-bcdc-23955f2d1b16
+    fromNodeFileId: d79435e0-00f1-4ab4-a847-0c27ca8cd916
+    toPortIdentifier: y
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: cbfe77f5-fb72-462b-82e5-387fb5d13dac
+    owner: {fileID: 11400000}
+    toNodeFileId: a4c1f466-38db-4eb2-98de-f9b18c2d6463
+    fromNodeFileId: 1a87c4a6-e2de-4c25-9a27-0eaa16897a82
+    toPortIdentifier: entity
+    fromPortIdentifier: Output
+    IsHidden: 0
+  - FileId: fe2cd7f8-ef8e-4c21-a49b-a9befd1c615f
+    owner: {fileID: 11400000}
+    toNodeFileId: 6c09b746-52ee-4ebe-97ff-32952b892553
+    fromNodeFileId: 40a44f7b-83bd-490d-ba97-b08bfc8925aa
+    toPortIdentifier: d
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 3976ced4-48f4-4efb-bab3-66b511f7105c
+    owner: {fileID: 11400000}
+    toNodeFileId: 1842c783-fa5c-4ec4-9695-765f7581b406
+    fromNodeFileId: 40a44f7b-83bd-490d-ba97-b08bfc8925aa
+    toPortIdentifier: x
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 8a5e1dda-bda0-4395-af45-825b60df1e31
+    owner: {fileID: 11400000}
+    toNodeFileId: dcedeac8-e386-40c7-a81a-bae7d3dce6bc
+    fromNodeFileId: 1842c783-fa5c-4ec4-9695-765f7581b406
+    toPortIdentifier: x
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 27773dee-7324-4894-a6fa-c55b5077ef66
+    owner: {fileID: 11400000}
+    toNodeFileId: 1082e39e-b3e8-4298-8364-cfa7e0c79560
+    fromNodeFileId: d0fe50b6-65de-41ce-9bfe-b5820e314369
+    toPortIdentifier: v1
+    fromPortIdentifier: position
+    IsHidden: 0
+  - FileId: ce69870a-2ed8-40a3-a535-408f7bf344ab
+    owner: {fileID: 11400000}
+    toNodeFileId: 1082e39e-b3e8-4298-8364-cfa7e0c79560
+    fromNodeFileId: cd347f91-50b1-464f-ba95-9e618f0a37f0
+    toPortIdentifier: v2
+    fromPortIdentifier: position
+    IsHidden: 0
+  - FileId: 6ba3ee75-7ec4-4da0-86a0-35bf5ff748a9
+    owner: {fileID: 11400000}
+    toNodeFileId: 3ffb343b-d114-479b-89d0-d34f456109b0
+    fromNodeFileId: e0cde4ab-d6e4-4718-aec9-ece6d3620935
+    toPortIdentifier: a
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: ade908a9-8cbc-4ba8-a831-a8f7c28ac56c
+    owner: {fileID: 11400000}
+    toNodeFileId: eca875fe-ae40-4c61-a6b1-e12270b9fa5c
+    fromNodeFileId: e0cde4ab-d6e4-4718-aec9-ece6d3620935
+    toPortIdentifier: a
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 78891a66-88ee-42ae-8699-c11a82e9a952
+    owner: {fileID: 11400000}
+    toNodeFileId: e0cde4ab-d6e4-4718-aec9-ece6d3620935
+    fromNodeFileId: 1082e39e-b3e8-4298-8364-cfa7e0c79560
+    toPortIdentifier: v
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 364166a8-5417-43db-b8c7-b641b9c53190
+    owner: {fileID: 11400000}
+    toNodeFileId: 36d22c6b-36af-44aa-913a-e11a04b4af0f
+    fromNodeFileId: eb305209-f90b-4dd5-bcdc-23955f2d1b16
+    toPortIdentifier: impulse
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: c4ce3675-8129-48fb-b564-35dc98f27175
+    owner: {fileID: 11400000}
+    toNodeFileId: 70475f31-e62e-4050-93e5-346ef91cebb3
+    fromNodeFileId: 1d3de1c4-195a-4cab-8d0d-7889c1c296d2
+    toPortIdentifier: y
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 84d61d8d-d189-45a5-9305-f20495c6aad5
+    owner: {fileID: 11400000}
+    toNodeFileId: 263b5fde-7d7c-4a58-955d-0a9d3b590989
+    fromNodeFileId: eca875fe-ae40-4c61-a6b1-e12270b9fa5c
+    toPortIdentifier: x
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: d83b41e5-e21e-49de-bb3a-6e850dbb51d7
+    owner: {fileID: 11400000}
+    toNodeFileId: b3c0180a-6ca9-47c1-b089-a5fa6a909f9d
+    fromNodeFileId: 3ffb343b-d114-479b-89d0-d34f456109b0
+    toPortIdentifier: v
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 8ab33aa4-9b50-4b7e-8c17-6c816a57c822
+    owner: {fileID: 11400000}
+    toNodeFileId: 263b5fde-7d7c-4a58-955d-0a9d3b590989
+    fromNodeFileId: b3c0180a-6ca9-47c1-b089-a5fa6a909f9d
+    toPortIdentifier: y
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 8b77b2a9-35fd-42e8-afe9-a417b95fa2f5
+    owner: {fileID: 11400000}
+    toNodeFileId: fe31fefe-2fb1-412c-8640-f8c16ca2e0a6
+    fromNodeFileId: 3ffb343b-d114-479b-89d0-d34f456109b0
+    toPortIdentifier: v
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: f4ac3509-511a-4a80-bf6d-6c4a1a2b5079
+    owner: {fileID: 11400000}
+    toNodeFileId: fe31fefe-2fb1-412c-8640-f8c16ca2e0a6
+    fromNodeFileId: b3c0180a-6ca9-47c1-b089-a5fa6a909f9d
+    toPortIdentifier: d
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 88beeff0-d6e8-489a-9c9c-841270fe6f8d
+    owner: {fileID: 11400000}
+    toNodeFileId: 36d22c6b-36af-44aa-913a-e11a04b4af0f
+    fromNodeFileId: fe31fefe-2fb1-412c-8640-f8c16ca2e0a6
+    toPortIdentifier: worldAxis
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 963caf87-6e44-4b69-8fa0-ad9d4eb98a9b
+    owner: {fileID: 11400000}
+    toNodeFileId: 820a546f-ea1c-468a-9c36-21eabe985601
+    fromNodeFileId: 263b5fde-7d7c-4a58-955d-0a9d3b590989
+    toPortIdentifier: x
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 68b8be9f-edf0-4851-89f1-23475fefcb7f
+    owner: {fileID: 11400000}
+    toNodeFileId: beca0e30-408d-4608-aedd-4dadb9428fad
+    fromNodeFileId: 820a546f-ea1c-468a-9c36-21eabe985601
+    toPortIdentifier: x
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: cd1eb431-62a5-4ee0-b5ed-f494e60dbeba
+    owner: {fileID: 11400000}
+    toNodeFileId: eecb1e2d-a940-42db-b864-17970566bdee
+    fromNodeFileId: 820a546f-ea1c-468a-9c36-21eabe985601
+    toPortIdentifier: x
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 5fdb067e-07f0-4720-b9cc-15a209562543
+    owner: {fileID: 11400000}
+    toNodeFileId: 40a44f7b-83bd-490d-ba97-b08bfc8925aa
+    fromNodeFileId: 78d302a8-88b5-4f1d-bfa1-edd005a47e8f
+    toPortIdentifier: v
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 3df0cbf2-f3e2-4733-b5cb-c7dbf15f0741
+    owner: {fileID: 11400000}
+    toNodeFileId: 6c09b746-52ee-4ebe-97ff-32952b892553
+    fromNodeFileId: 78d302a8-88b5-4f1d-bfa1-edd005a47e8f
+    toPortIdentifier: v
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 5da057c0-d6d5-4e98-a305-3709c7aeb6d4
+    owner: {fileID: 11400000}
+    toNodeFileId: 78d302a8-88b5-4f1d-bfa1-edd005a47e8f
+    fromNodeFileId: 1a87c4a6-e2de-4c25-9a27-0eaa16897a82
+    toPortIdentifier: entity
+    fromPortIdentifier: Output
+    IsHidden: 0
+  - FileId: 5c3a6a83-5cb6-4dbc-8679-632c90916616
+    owner: {fileID: 11400000}
+    toNodeFileId: a4c1f466-38db-4eb2-98de-f9b18c2d6463
+    fromNodeFileId: 6c09b746-52ee-4ebe-97ff-32952b892553
+    toPortIdentifier: worldAxis
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: bcdf73e1-0aa4-4853-b298-c5b5e1671e24
+    owner: {fileID: 11400000}
+    toNodeFileId: d79435e0-00f1-4ab4-a847-0c27ca8cd916
+    fromNodeFileId: 8f1ae4a8-5f03-4213-8a68-dbe31bbe0ca4
+    toPortIdentifier: f
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 5e2c4b58-4757-4a46-bd1a-d62f2c1dbffc
+    owner: {fileID: 11400000}
+    toNodeFileId: 8f1ae4a8-5f03-4213-8a68-dbe31bbe0ca4
+    fromNodeFileId: eecb1e2d-a940-42db-b864-17970566bdee
+    toPortIdentifier: x
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: cf4f7a2f-1955-42cf-a2ce-bfc0df70bbed
+    owner: {fileID: 11400000}
+    toNodeFileId: 70475f31-e62e-4050-93e5-346ef91cebb3
+    fromNodeFileId: 79266d2b-292b-48bb-a49a-88b22f65c207
+    toPortIdentifier: x
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 1b379e54-c946-41ec-857c-3e813162ea5b
+    owner: {fileID: 11400000}
+    toNodeFileId: 79266d2b-292b-48bb-a49a-88b22f65c207
+    fromNodeFileId: beca0e30-408d-4608-aedd-4dadb9428fad
+    toPortIdentifier: x
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 3d01af7e-88e7-4a00-8240-8d539cda7fc5
+    owner: {fileID: 11400000}
+    toNodeFileId: 121a5a8d-18b3-4c7c-8f8b-b86c31cde785
+    fromNodeFileId: dcedeac8-e386-40c7-a81a-bae7d3dce6bc
+    toPortIdentifier: x
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: 55c201de-afcb-44f0-babd-c8dd96da2e6b
+    owner: {fileID: 11400000}
+    toNodeFileId: a4c1f466-38db-4eb2-98de-f9b18c2d6463
+    fromNodeFileId: 121a5a8d-18b3-4c7c-8f8b-b86c31cde785
+    toPortIdentifier: impulse
+    fromPortIdentifier: output
+    IsHidden: 0
+  - FileId: fff51e34-77d5-4609-9dd8-1a91e492cd51
+    owner: {fileID: 11400000}
+    toNodeFileId: 1d3de1c4-195a-4cab-8d0d-7889c1c296d2
+    fromNodeFileId: d5c223ad-597f-4a11-9873-6dcb96008fc4
+    toPortIdentifier: x
+    fromPortIdentifier: volume_out
+    IsHidden: 0
+  groups:
+  - title: Player
+    color: {r: 0.8415094, g: 0.25880376, b: 0.25880376, a: 0.3}
+    position:
+      serializedVersion: 2
+      x: 597.6944
+      y: 10.633331
+      width: 460.79993
+      height: 294.4
+    size: {x: 400, y: 200}
+    innerNodeGUIDs:
+    - d5c223ad-597f-4a11-9873-6dcb96008fc4
+    - f17d63a8-8d31-4206-aa3c-0e5a3611785d
+    - cd347f91-50b1-464f-ba95-9e618f0a37f0
+    - 1d3de1c4-195a-4cab-8d0d-7889c1c296d2
+  - title: Environment
+    color: {r: 0.41063502, g: 0.8113208, b: 0.14542533, a: 0.3}
+    position:
+      serializedVersion: 2
+      x: -246.92853
+      y: -56.22249
+      width: 780
+      height: 361.6
+    size: {x: 400, y: 200}
+    innerNodeGUIDs:
+    - 58f8f319-d910-446b-96e9-5c8085109569
+    - 61cd2655-669c-4291-b956-46622dfe8569
+    - deac340b-9b31-446b-b8eb-54be5c14f791
+    - 9bfe5875-ae69-4897-ba98-cc4bc64252da
+    - d1652c5b-795a-42af-aac0-91b19ab4b7ba
+    - e4abcf9a-3479-4e6c-a46e-28e26ede2866
+    - d0fe50b6-65de-41ce-9bfe-b5820e314369
+    - b2f84aa5-2c7d-4965-9299-8c4d628ba860
+    - 45d599bc-96e3-424d-936f-99e42eb7d0e0
+    - e02023d1-8098-472b-b758-648e4ff76d44
+  - title: Target direction algorithm
+    color: {r: 0, g: 0, b: 0, a: 0.3}
+    position:
+      serializedVersion: 2
+      x: 457.144
+      y: 387.62488
+      width: 369.6
+      height: 179.19998
+    size: {x: 400, y: 200}
+    innerNodeGUIDs:
+    - 1082e39e-b3e8-4298-8364-cfa7e0c79560
+    - e0cde4ab-d6e4-4718-aec9-ece6d3620935
+  - title: PID controller
+    color: {r: 0, g: 0.26804727, b: 0.87169814, a: 0.3}
+    position:
+      serializedVersion: 2
+      x: 34.699085
+      y: 619.07
+      width: 1032.8
+      height: 677.6
+    size: {x: 400, y: 200}
+    innerNodeGUIDs:
+    - 36d22c6b-36af-44aa-913a-e11a04b4af0f
+    - eb305209-f90b-4dd5-bcdc-23955f2d1b16
+    - 4518ec89-e112-41da-8f23-d99f54fbf0e9
+    - beca0e30-408d-4608-aedd-4dadb9428fad
+    - 70475f31-e62e-4050-93e5-346ef91cebb3
+    - eecb1e2d-a940-42db-b864-17970566bdee
+    - d79435e0-00f1-4ab4-a847-0c27ca8cd916
+    - cfd72729-7a4c-4c8b-85f1-23bac264757f
+    - dcedeac8-e386-40c7-a81a-bae7d3dce6bc
+    - 40a44f7b-83bd-490d-ba97-b08bfc8925aa
+    - 6c09b746-52ee-4ebe-97ff-32952b892553
+    - 1842c783-fa5c-4ec4-9695-765f7581b406
+    - a4c1f466-38db-4eb2-98de-f9b18c2d6463
+    - 1a87c4a6-e2de-4c25-9a27-0eaa16897a82
+    - eca875fe-ae40-4c61-a6b1-e12270b9fa5c
+    - 3ffb343b-d114-479b-89d0-d34f456109b0
+    - 263b5fde-7d7c-4a58-955d-0a9d3b590989
+    - b3c0180a-6ca9-47c1-b089-a5fa6a909f9d
+    - fe31fefe-2fb1-412c-8640-f8c16ca2e0a6
+    - 820a546f-ea1c-468a-9c36-21eabe985601
+    - 78d302a8-88b5-4f1d-bfa1-edd005a47e8f
+    - 8f1ae4a8-5f03-4213-8a68-dbe31bbe0ca4
+    - 79266d2b-292b-48bb-a49a-88b22f65c207
+    - 121a5a8d-18b3-4c7c-8f8b-b86c31cde785
+  stackNodes: []
+  stickyNotes: []
+  runtimeAssetGuid:
+    SceneObjectIdentifier0: 0
+    SceneObjectIdentifier1: 0
+    AssetGUID:
+      Value:
+        x: 0
+        y: 0
+        z: 0
+        w: 0
+    IdentifierType: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 7527129430544089431
+      type: {class: EcsComponentNode, ns: Lattice.Nodes, asm: Lattice.StandardLibrary}
+      data:
+        FileId: d5c223ad-597f-4a11-9873-6dcb96008fc4
+        customName: 
+        Position:
+          x: 848.0943
+          y: 70.63338
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        ComponentType:
+          serializedType: Aniki.PlayerInput.PlayerInput, PlayerInput, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        AddDuringBake: 0
+        SystemView:
+          serializedType: 
+    - rid: 7527129452888719701
+      type: {class: FindEntity, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 58f8f319-d910-446b-96e9-5c8085109569
+        customName: 
+        Position:
+          x: -131.72855
+          y: 3.777546
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        GameObjectName: big sphere
+    - rid: 7527129452888719702
+      type: {class: FindEntity, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 61cd2655-669c-4291-b956-46622dfe8569
+        customName: 
+        Position:
+          x: 163.47145
+          y: 3.777546
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        GameObjectName: small sphere
+    - rid: 7527129452888719703
+      type: {class: EcsComponentNode, ns: Lattice.Nodes, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 9bfe5875-ae69-4897-ba98-cc4bc64252da
+        customName: 
+        Position:
+          x: -221.32855
+          y: 140.57755
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        ComponentType:
+          serializedType: Aniki.Physics.FieldSource, Physics, Version=0.0.0.0, Culture=neutral,
+            PublicKeyToken=null
+        AddDuringBake: 0
+        SystemView:
+          serializedType: 
+    - rid: 7527129452888719704
+      type: {class: EcsComponentNode, ns: Lattice.Nodes, asm: Lattice.StandardLibrary}
+      data:
+        FileId: deac340b-9b31-446b-b8eb-54be5c14f791
+        customName: 
+        Position:
+          x: 163.47145
+          y: 140.57755
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        ComponentType:
+          serializedType: Aniki.Physics.FieldSource, Physics, Version=0.0.0.0, Culture=neutral,
+            PublicKeyToken=null
+        AddDuringBake: 0
+        SystemView:
+          serializedType: 
+    - rid: 7527129452888719705
+      type: {class: EcsComponentNode, ns: Lattice.Nodes, asm: Lattice.StandardLibrary}
+      data:
+        FileId: d1652c5b-795a-42af-aac0-91b19ab4b7ba
+        customName: 
+        Position:
+          x: -52.528553
+          y: 140.57755
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        ComponentType:
+          serializedType: Latios.Transforms.WorldTransform, Latios.Transforms, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        AddDuringBake: 0
+        SystemView:
+          serializedType: 
+    - rid: 7527129452888719706
+      type: {class: EcsComponentNode, ns: Lattice.Nodes, asm: Lattice.StandardLibrary}
+      data:
+        FileId: f17d63a8-8d31-4206-aa3c-0e5a3611785d
+        customName: 
+        Position:
+          x: 640.8943
+          y: 70.63338
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        ComponentType:
+          serializedType: Latios.Transforms.WorldTransform, Latios.Transforms, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        AddDuringBake: 0
+        SystemView:
+          serializedType: 
+    - rid: 7527129452888719707
+      type: {class: EcsComponentNode, ns: Lattice.Nodes, asm: Lattice.StandardLibrary}
+      data:
+        FileId: e4abcf9a-3479-4e6c-a46e-28e26ede2866
+        customName: 
+        Position:
+          x: 333.07147
+          y: 140.57755
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        ComponentType:
+          serializedType: Latios.Transforms.WorldTransform, Latios.Transforms, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        AddDuringBake: 0
+        SystemView:
+          serializedType: 
+    - rid: 7527129452888719712
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: cd347f91-50b1-464f-ba95-9e618f0a37f0
+        customName: 
+        Position:
+          x: 623.2943
+          y: 155.43336
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Latios, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: SplitTransformQvvs
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129452888719714
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: b2f84aa5-2c7d-4965-9299-8c4d628ba860
+        customName: 
+        Position:
+          x: -52.528553
+          y: 238.17754
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Latios, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: SplitTransformQvvs
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129452888719715
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: d0fe50b6-65de-41ce-9bfe-b5820e314369
+        customName: 
+        Position:
+          x: 306.67145
+          y: 238.17754
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Latios, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: SplitTransformQvvs
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129476110221390
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 36d22c6b-36af-44aa-913a-e11a04b4af0f
+        customName: 
+        Position:
+          x: 849.0991
+          y: 1126.27
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Latios, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: AddAngularImpulse
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129476110221392
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 45d599bc-96e3-424d-936f-99e42eb7d0e0
+        customName: 
+        Position:
+          x: -206.92856
+          y: 238.17754
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Utilities, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Frequency
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129476110221393
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: e02023d1-8098-472b-b758-648e4ff76d44
+        customName: 
+        Position:
+          x: 180.27144
+          y: 238.17754
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Utilities, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Frequency
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129501058990427
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: eca875fe-ae40-4c61-a6b1-e12270b9fa5c
+        customName: TARGET DIRECTION
+        Position:
+          x: 793.8991
+          y: 679.06995
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Float3Dot
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129501058990428
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 3ffb343b-d114-479b-89d0-d34f456109b0
+        customName: TARGET DIRECTION
+        Position:
+          x: 938.6991
+          y: 679.06995
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Float3Cross
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129501058990429
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: eb305209-f90b-4dd5-bcdc-23955f2d1b16
+        customName: 
+        Position:
+          x: 757.0991
+          y: 923.06995
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Sum
+          Binding: 24
+        PortDefaultValues:
+        - rid: 7527129564507013124
+        - rid: 7527129564507013125
+    - rid: 7527129564507013124
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 0
+        Port: x
+    - rid: 7527129564507013125
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 0
+        Port: y
+    - rid: 7527129564507013128
+      type: {class: EntityNode, ns: Lattice.Nodes, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 4518ec89-e112-41da-8f23-d99f54fbf0e9
+        customName: 
+        Position:
+          x: 833.0991
+          y: 1083.8699
+        collapsedToState: 0
+        DoNotLogErrors: 0
+    - rid: 7527129564507013131
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: beca0e30-408d-4608-aedd-4dadb9428fad
+        customName: P
+        Position:
+          x: 385.0991
+          y: 784.67
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Multiplication
+          Binding: 24
+        PortDefaultValues:
+        - rid: 7527129564507013132
+        - rid: 7527129564507013133
+    - rid: 7527129564507013132
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 10
+        Port: x
+    - rid: 7527129564507013133
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 100
+        Port: y
+    - rid: 7527129564507013135
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 70475f31-e62e-4050-93e5-346ef91cebb3
+        customName: VOLUME
+        Position:
+          x: 648.0001
+          y: 683.20013
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Multiplication
+          Binding: 24
+        PortDefaultValues:
+        - rid: 7527129564507013136
+        - rid: 7527129564507013137
+    - rid: 7527129564507013136
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 0
+        Port: x
+    - rid: 7527129564507013137
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 0
+        Port: y
+    - rid: 7527129564507013138
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: eecb1e2d-a940-42db-b864-17970566bdee
+        customName: I
+        Position:
+          x: 385.0991
+          y: 951.06995
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Multiplication
+          Binding: 24
+        PortDefaultValues:
+        - rid: 7527129564507013139
+        - rid: 7527129564507013140
+    - rid: 7527129564507013139
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 0
+        Port: x
+    - rid: 7527129564507013140
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 5
+        Port: y
+    - rid: 7527129564507013218
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: d79435e0-00f1-4ab4-a847-0c27ca8cd916
+        customName: 
+        Position:
+          x: 651.4991
+          y: 1070.27
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Integral
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129564507013219
+      type: {class: EntityNode, ns: Lattice.Nodes, asm: Lattice.StandardLibrary}
+      data:
+        FileId: cfd72729-7a4c-4c8b-85f1-23bac264757f
+        customName: 
+        Position:
+          x: 676.2991
+          y: 1032.6699
+        collapsedToState: 0
+        DoNotLogErrors: 0
+    - rid: 7527129564507013223
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 40a44f7b-83bd-490d-ba97-b08bfc8925aa
+        customName: 
+        Position:
+          x: 141.09908
+          y: 1024.6699
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Float3Magnitude
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129564507013224
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: a4c1f466-38db-4eb2-98de-f9b18c2d6463
+        customName: 
+        Position:
+          x: 78.69908
+          y: 1228.6699
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Latios, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: AddAngularImpulse
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129564507013225
+      type: {class: EntityNode, ns: Lattice.Nodes, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 1a87c4a6-e2de-4c25-9a27-0eaa16897a82
+        customName: 
+        Position:
+          x: 60.299088
+          y: 844.67
+        collapsedToState: 0
+        DoNotLogErrors: 0
+    - rid: 7527129564507013227
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 6c09b746-52ee-4ebe-97ff-32952b892553
+        customName: 
+        Position:
+          x: 95.499084
+          y: 1108.6699
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Float3Division
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129564507013228
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 1842c783-fa5c-4ec4-9695-765f7581b406
+        customName: 
+        Position:
+          x: 215.49908
+          y: 1108.6699
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Minus
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129564507013229
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: dcedeac8-e386-40c7-a81a-bae7d3dce6bc
+        customName: D
+        Position:
+          x: 385.8991
+          y: 1094.27
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Multiplication
+          Binding: 24
+        PortDefaultValues:
+        - rid: 7527129564507013230
+        - rid: 7527129564507013231
+    - rid: 7527129564507013230
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 0
+        Port: x
+    - rid: 7527129564507013231
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 500
+        Port: y
+    - rid: 7527129575414824960
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 1082e39e-b3e8-4298-8364-cfa7e0c79560
+        customName: 
+        Position:
+          x: 482.744
+          y: 447.62503
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Float3Difference
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129575414824961
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: e0cde4ab-d6e4-4718-aec9-ece6d3620935
+        customName: 
+        Position:
+          x: 485.14398
+          y: 498.825
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: NormalizeFloat3
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129575414825039
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 1d3de1c4-195a-4cab-8d0d-7889c1c296d2
+        customName: +60db
+        Position:
+          x: 887.2943
+          y: 163.43336
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Sum
+          Binding: 24
+        PortDefaultValues:
+        - rid: 7527129575414825040
+        - rid: 7527129575414825041
+    - rid: 7527129575414825040
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: -40
+        Port: x
+    - rid: 7527129575414825041
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 60
+        Port: y
+    - rid: 7527129747899285592
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 263b5fde-7d7c-4a58-955d-0a9d3b590989
+        customName: 
+        Position:
+          x: 814.6991
+          y: 777.47
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Atan2
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129747899285593
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: b3c0180a-6ca9-47c1-b089-a5fa6a909f9d
+        customName: 
+        Position:
+          x: 855.4991
+          y: 721.47
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Float3Magnitude
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129747899285594
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: fe31fefe-2fb1-412c-8640-f8c16ca2e0a6
+        customName: AxisRotateAround
+        Position:
+          x: 913.8991
+          y: 834.26996
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Float3Division
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129747899285596
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 820a546f-ea1c-468a-9c36-21eabe985601
+        customName: AngleRotateBy
+        Position:
+          x: 793.8991
+          y: 834.26996
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Minus
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 7527129752716705868
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 78d302a8-88b5-4f1d-bfa1-edd005a47e8f
+        customName: 
+        Position:
+          x: 128.29909
+          y: 930.26996
+        collapsedToState: 0
+        DoNotLogErrors: 1
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Latios, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: WorldAngularVelocity
+          Binding: 24
+        PortDefaultValues: []
+    - rid: 8271589722675740746
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 8f1ae4a8-5f03-4213-8a68-dbe31bbe0ca4
+        customName: i scale
+        Position:
+          x: 545.8991
+          y: 1014.27
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Division
+          Binding: 24
+        PortDefaultValues:
+        - rid: 8271589722675740747
+        - rid: 8271589722675740748
+    - rid: 8271589722675740747
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 0
+        Port: x
+    - rid: 8271589722675740748
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 100000
+        Port: y
+    - rid: 8271589722675740749
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 79266d2b-292b-48bb-a49a-88b22f65c207
+        customName: p scale
+        Position:
+          x: 541.0991
+          y: 849.47
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Division
+          Binding: 24
+        PortDefaultValues:
+        - rid: 8271589722675740750
+        - rid: 8271589722675740751
+    - rid: 8271589722675740750
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 0
+        Port: x
+    - rid: 8271589722675740751
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 100000
+        Port: y
+    - rid: 8271589722675740752
+      type: {class: ScriptNode, ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        FileId: 121a5a8d-18b3-4c7c-8f8b-b86c31cde785
+        customName: d scale
+        Position:
+          x: 230.69908
+          y: 1168.6699
+        collapsedToState: 0
+        DoNotLogErrors: 0
+        Method:
+          AssemblyQualifiedTypeName: Aniki.Lattice.Math, Aniki.Lattice, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+          MethodName: Division
+          Binding: 24
+        PortDefaultValues:
+        - rid: 8271589722675740753
+        - rid: 8271589722675740754
+    - rid: 8271589722675740753
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 0
+        Port: x
+    - rid: 8271589722675740754
+      type: {class: 'PortDefault`1[[System.Single, mscorlib]]', ns: Lattice.StandardLibrary, asm: Lattice.StandardLibrary}
+      data:
+        Value: 100000
+        Port: y
