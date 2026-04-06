@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Settings/SampleSceneProfile.asset.meta
+guid: 10fc4df2da32a41aaa32d77bc913491c
+========
 guid: 0d992f5372a56e0409d4ca3cf74ee6fd
+>>>>>>>> Voogle:Assets/Materials/SoundResponsiveColor.mat.meta
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 2100000
