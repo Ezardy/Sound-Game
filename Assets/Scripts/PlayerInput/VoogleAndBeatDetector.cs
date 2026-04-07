@@ -52,24 +52,20 @@ namespace Aniki.PlayerInput {
 		private float											minQueryDurationSeconds = 0.5f;
 		[SerializeField, Range(1.0f, 10.0f)]
 		private float											maxQueryDurationSeconds = 4.0f;
-/*
 		[SerializeField]
 		private uint											matchesCount = 4;
 		[SerializeField]
 		private SerializedDictionary<GroupSpecification, bool>	voogleGroups;
-*/
 
 		public bool												IsVoiceActive {get; private set;} = false;
 		public SpectralFluxInfo									LastFluxInfo {get => fluxAnalyzer?.LastFluxInfo;}
 		public SpectralFluxInfo									LastAnalyzedFluxInfo {get => fluxAnalyzer?.LastAnalyzedFluxInfo;}
 
-/*
 		[Serializable]
 		public struct GroupSpecification {
 			public Voogle.proto.VoogleGroup	group;
 			public string					description;
 		}
-*/
 
 		private void	Start() {
 			audioInput = GetComponent<Lasp.AudioLevelTracker>();
@@ -101,10 +97,10 @@ namespace Aniki.PlayerInput {
 		private void	Update() {
 			slice = audioInput.audioDataSlice;
 			DetectVoice();
-			//PackMicroInput();
+			PackMicroInput();
 			AnalizeVoice();
 		}
-/*
+
 		private void	PackMicroInput() {
 			if (CountingMessageBroker.SubscribersCount(typeof(VoiceQuery)) > 0) {
 				if (IsVoiceActive) {
@@ -123,7 +119,6 @@ namespace Aniki.PlayerInput {
 					writeHead = 0;
 			}
 		}
-*/
 
 		private void ShiftRemainder() {
 			int	newHead = 0;
@@ -131,7 +126,7 @@ namespace Aniki.PlayerInput {
 				fullBuffer[newHead] = fullBuffer[sendHead];
 			writeHead = newHead;
 		}
-/*
+
 		private void	SendMicroInput() {
 			int	sends = (writeHead - sendHead) / samplesPerSegment + 1;
 			for (int i = 1; i < sends; i += 1) {
@@ -154,7 +149,6 @@ namespace Aniki.PlayerInput {
 			}
 			sendHead = writeHead / samplesPerSegment * samplesPerSegment;
 		}
-*/
 
 		private void	AnalizeVoice() {
 			if (CountingMessageBroker.SubscribersCount(typeof(SpectralFluxInfo)) > 0) {
@@ -194,7 +188,7 @@ namespace Aniki.PlayerInput {
 		private void	OnDestroy() {
 			fullBuffer.Dispose();
 		}
-/*
+
 		private void	OnVoiceQueryReceived(VoiceQuery voiceQuery) {
 			Debug.LogFormat("{0}: {1} samples received", voiceQuery.normalizedDuration,
 				voiceQuery.query.Data.Count);
@@ -203,7 +197,7 @@ namespace Aniki.PlayerInput {
 			//				.ToUnixTimeMilliseconds().ToString()),
 			//			voiceQuery.query.Data.ToArray(), (uint)voiceQuery.query.Freq).Forget();
 		}
-*/
+
 		private void	OnBeat(SpectralFluxInfo info) {
 			Debug.LogFormat("Beat! threshold: {0}; flux: {1}", info.threshold, info.spectralFlux);
 		}

@@ -1,4 +1,5 @@
 using System.Runtime.InteropServices;
+using Cysharp.Text;
 using Lasp;
 using MyBox;
 using Unity.Collections;
@@ -40,8 +41,7 @@ namespace Aniki.PlayerInput {
 		[DllImport("LibPyin")]
 		static extern void	pyinc_set_cut_off(float cut_off);
 
-		public float	Frequency {get; private set;} = 0f;
-		public float	Volume {get; private set;} = -60f;
+		public float Frequency {get; private set;} = 0f;
 
 		private AudioLevelTracker	levelTracker;
 		private int					pitchCount = 0;
@@ -58,23 +58,19 @@ namespace Aniki.PlayerInput {
 
 		private unsafe void	Estimate() {
 			if (levelTracker.normalizedLevel > 0.01f) {
-				NativeArray<float> samples = new(levelTracker.audioDataSlice.Length, Allocator.Temp, NativeArrayOptions.UninitializedMemory);
+				NativeArray<float>	samples = new(levelTracker.audioDataSlice.Length, Allocator.Temp, NativeArrayOptions.UninitializedMemory);
 				samples.Slice().CopyFrom(levelTracker.audioDataSlice);
-				PyincPitchRange result = pyinc_feed((float*)samples.GetUnsafeReadOnlyPtr(), samples.Length);
-				PyincPitchRange allPitches = pyinc_get_pitches();
-				if (result.begin != result.end && *result.begin > minFrequency && *result.begin < maxFrequency) {
+				PyincPitchRange	result = pyinc_feed((float *)samples.GetUnsafeReadOnlyPtr(), samples.Length);
+				PyincPitchRange	allPitches = pyinc_get_pitches();
+				if (result.begin != result.end && *result.begin > minFrequency && *result.begin < maxFrequency)
 					Frequency = *result.begin;
-					Volume = levelTracker.inputLevel;
-				}
 				pitchCount += (int)(result.end - result.begin);
 				if (pitchCount > 50) {
 					pyinc_clear();
 					pitchCount = 0;
 				}
-			} else {
+			} else
 				Frequency = 0;
-				Volume = -60f;
-			}
 		}
 
 		private void	OnDestroy() {

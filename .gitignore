@@ -81,3 +81,5 @@ SceneDependencyCache/
 *__pycache__*
 /Assets/StreamingAssets/voogle/generated
 /Assets/StreamingAssets/voogle/generated.meta
+/Assets/Unity.VisualScripting.Generated
+/Assets/Unity.VisualScripting.Generated.meta

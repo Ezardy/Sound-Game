@@ -14,7 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_GroupName: Default Local Group
   m_GUID: f539b9d65a4f0af4e9e0dd326b4d7bc2
-  m_SerializeEntries: []
+  m_SerializeEntries:
+  - m_GUID: f9f35bffe4cf17a4296928d63f49033f
+    m_Address: Assets/Voogle/StandardAudio
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Audio
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: c97242a708446a7408e4cd1eb02a2388, type: 2}
   m_SchemaSet:
